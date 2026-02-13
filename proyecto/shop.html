@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Moda Elegante</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/home.css"> <!-- Reuse home styles for grid -->
+</head>
+
+<body>
+    <header id="main-header">
+        <div class="container header-container">
+            <button class="mobile-menu-toggle" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <div class="logo">
+                <a href="index.html">
+                    <h1>MODA</h1>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="shop.html" class="active">Catálogo</a></li>
+                    <li><a href="services.html">Servicios</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-utilities">
+                <a href="#" aria-label="Buscar" class="search-toggle"><svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg></a>
+                <a href="#" aria-label="Mi Cuenta"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg></a>
+                <a href="#" aria-label="Carrito" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+        <!-- Search Bar Overlay -->
+        <div class="search-bar"
+            style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; padding: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <div class="container" style="display: flex; gap: 10px;">
+                <input type="text" placeholder="Buscar productos..."
+                    style="width: 100%; padding: 10px; border: 1px solid #ddd;">
+                <button class="btn btn-primary">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <h2 class="section-title">Catálogo Completo</h2>
+        <div class="product-grid">
+            <!-- Reuse products for demo -->
+            <div class="product-card">
+                <div class="product-image"><img
+                        src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Vestido Floral"></div>
+                <div class="product-info">
+                    <h4 class="product-name">Vestido Floral</h4>
+                    <p class="product-price">$1,299.00</p><button class="btn btn-secondary">Añadir</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img
+                        src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Camisa Casual"></div>
+                <div class="product-info">
+                    <h4 class="product-name">Camisa Oxford</h4>
+                    <p class="product-price">$899.00</p><button class="btn btn-secondary">Añadir</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img
+                        src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Vestido Terciopelo"></div>
+                <div class="product-info">
+                    <h4 class="product-name">Vestido Terciopelo</h4>
+                    <p class="product-price">$1,599.00</p><button class="btn btn-secondary">Añadir</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img
+                        src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Chaqueta Denim"></div>
+                <div class="product-info">
+                    <h4 class="product-name">Chaqueta Denim</h4>
+                    <p class="product-price">$1,100.00</p><button class="btn btn-secondary">Añadir</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Moda Elegante. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
